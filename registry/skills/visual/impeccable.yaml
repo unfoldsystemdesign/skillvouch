@@ -1,0 +1,19 @@
+schema_version: 1
+id: visual/impeccable
+name: impeccable
+source:
+  repo: https://github.com/pbakaus/impeccable
+  path: .agents/skills/impeccable
+  commit_sha: 98b3a9d307d5e2477bac5fba66b557c8728bf3ad
+  tree_sha256: a2cdda166380d6ac652850719056a2d5a4b1b1180902f04a32dfd59c79d75ac0
+license: Apache-2.0
+packs:
+- visual-engineering
+agents:
+- claude
+- gemini
+- cursor
+- codex
+audit:
+  frontmatter_tokens: 145
+  status: verified

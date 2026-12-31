@@ -1,0 +1,10 @@
+schema_version: 1
+id: agent-ops
+title: Agent Ops, CI/CD & Token Efficiency
+description: Parallel agent orchestration, token-saving workflows, CI/CD automation, and self-learning skill capture.
+token_cap: 1500
+skills:
+  - agent/caveman
+  - agent/ci-cd-automation
+  - agent/dispatching-parallel-agents
+  - agent/self-learning

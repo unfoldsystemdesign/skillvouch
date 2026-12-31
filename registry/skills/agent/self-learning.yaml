@@ -1,0 +1,19 @@
+schema_version: 1
+id: agent/self-learning
+name: self-learning
+source:
+  repo: https://github.com/Kulaxyz/self-learning-skills
+  path: skills/self-learning
+  commit_sha: 1304fce375b5d4c4508cab9eea05bbb8b95c38f6
+  tree_sha256: 071645440a58d204963c9750e323b83d94a1a89261b85b6f1aec2033fe30f65f
+license: MIT
+packs:
+- agent-ops
+agents:
+- claude
+- gemini
+- cursor
+- codex
+audit:
+  frontmatter_tokens: 264
+  status: verified

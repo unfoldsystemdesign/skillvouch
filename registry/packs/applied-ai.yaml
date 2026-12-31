@@ -1,0 +1,10 @@
+schema_version: 1
+id: applied-ai
+title: Applied AI, Context Engineering & Planning
+description: Context engineering, structured brainstorming, domain modeling, and natural human writing workflows.
+token_cap: 1500
+skills:
+  - ai/brainstorming
+  - ai/context-engineering
+  - ai/domain-modeling
+  - ai/humanizer

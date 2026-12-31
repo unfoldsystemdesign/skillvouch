@@ -1,7 +1,11 @@
 schema_version: 1
 id: visual-engineering
-title: Visual Storytelling and Technical Diagramming
+title: Visual Storytelling, Diagramming & Frontend Design
+description: Architecture diagrams, visual explainers, design vocabulary, accessibility audits, and UX flow testing.
 token_cap: 1500
 skills:
   - visual/excalidraw-diagram
   - visual/visual-explainer
+  - visual/impeccable
+  - visual/accessibility-engineering
+  - visual/flow-test

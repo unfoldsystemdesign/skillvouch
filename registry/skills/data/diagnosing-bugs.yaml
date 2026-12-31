@@ -1,0 +1,19 @@
+schema_version: 1
+id: data/diagnosing-bugs
+name: diagnosing-bugs
+source:
+  repo: https://github.com/mattpocock/skills
+  path: skills/engineering/diagnosing-bugs
+  commit_sha: 558baad362af1352fb24c7998d758ba15ed8d581
+  tree_sha256: 29faf0d352422aa58beb0ce4666a49bdfdd5d2cc065c9dfe9be7b7e89fbdf584
+license: MIT
+packs:
+- data-engineering
+agents:
+- claude
+- gemini
+- cursor
+- codex
+audit:
+  frontmatter_tokens: 45
+  status: verified

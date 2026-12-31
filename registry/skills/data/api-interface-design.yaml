@@ -1,0 +1,19 @@
+schema_version: 1
+id: data/api-interface-design
+name: api-and-interface-design
+source:
+  repo: https://github.com/addyosmani/agent-skills
+  path: skills/api-and-interface-design
+  commit_sha: abeb209c43eb9fff62ab078d48c16d8d11d6257c
+  tree_sha256: 3ffe96472f34231ef70f67466fe8ad2915ed9ddfc380f81dd9fdff10f3615b9f
+license: MIT
+packs:
+- data-engineering
+agents:
+- claude
+- gemini
+- cursor
+- codex
+audit:
+  frontmatter_tokens: 51
+  status: verified

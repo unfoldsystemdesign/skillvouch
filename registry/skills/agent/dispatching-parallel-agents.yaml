@@ -1,0 +1,19 @@
+schema_version: 1
+id: agent/dispatching-parallel-agents
+name: dispatching-parallel-agents
+source:
+  repo: https://github.com/obra/superpowers
+  path: skills/dispatching-parallel-agents
+  commit_sha: 522986dabe61efd8bee711a6ffe30df679cf6195
+  tree_sha256: 1acb899b23c2bdb5af5961e7b97ba43fb2a5593822db755747ef3d5db9f825a4
+license: MIT
+packs:
+- agent-ops
+agents:
+- claude
+- gemini
+- cursor
+- codex
+audit:
+  frontmatter_tokens: 30
+  status: verified

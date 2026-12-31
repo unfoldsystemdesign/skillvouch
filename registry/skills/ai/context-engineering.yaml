@@ -1,0 +1,19 @@
+schema_version: 1
+id: ai/context-engineering
+name: context-engineering
+source:
+  repo: https://github.com/addyosmani/agent-skills
+  path: skills/context-engineering
+  commit_sha: abeb209c43eb9fff62ab078d48c16d8d11d6257c
+  tree_sha256: 36df4c6e4d2ea6020940682768b55ba622f17c4068f181bb91b8d6d50321d931
+license: MIT
+packs:
+- applied-ai
+agents:
+- claude
+- gemini
+- cursor
+- codex
+audit:
+  frontmatter_tokens: 47
+  status: verified

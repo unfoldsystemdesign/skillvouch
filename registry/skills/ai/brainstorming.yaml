@@ -1,0 +1,19 @@
+schema_version: 1
+id: ai/brainstorming
+name: brainstorming
+source:
+  repo: https://github.com/obra/superpowers
+  path: skills/brainstorming
+  commit_sha: 522986dabe61efd8bee711a6ffe30df679cf6195
+  tree_sha256: d931e6f2a04ba8080f63fc0f4dd028d49025136f69a6ebdc7143a87cf2264fd3
+license: MIT
+packs:
+- applied-ai
+agents:
+- claude
+- gemini
+- cursor
+- codex
+audit:
+  frontmatter_tokens: 50
+  status: verified

@@ -1,0 +1,19 @@
+schema_version: 1
+id: agent/caveman
+name: caveman
+source:
+  repo: https://github.com/JuliusBrussee/caveman
+  path: plugins/caveman/skills/caveman
+  commit_sha: 95227c7c981aa64e97c2398cb3d704e2612fe4b7
+  tree_sha256: f378631cd9fd2532e651fb14fe549f2bce13e9a35a1ef4c18415e5e82921d0e0
+license: Apache-2.0
+packs:
+- agent-ops
+agents:
+- claude
+- gemini
+- cursor
+- codex
+audit:
+  frontmatter_tokens: 71
+  status: verified

@@ -1,0 +1,10 @@
+schema_version: 1
+id: data-engineering
+title: Experimentation, Analytics & Systems Debugging
+description: A/B test design, experiment readouts, API/data interface design, and systematic bug diagnosis.
+token_cap: 1500
+skills:
+  - data/ab-test-design
+  - data/experiment-readout
+  - data/api-interface-design
+  - data/diagnosing-bugs

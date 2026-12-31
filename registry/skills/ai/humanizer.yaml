@@ -1,0 +1,19 @@
+schema_version: 1
+id: ai/humanizer
+name: humanizer
+source:
+  repo: https://github.com/blader/humanizer
+  path: skills/humanizer
+  commit_sha: 4440bf266fc1958ed52729e830c0c9139f6dbfc3
+  tree_sha256: e34c6a5e9bd15f31340aa04d851f0655a7d35cda84c41f6d755a7e8fcf5952ab
+license: MIT
+packs:
+- applied-ai
+agents:
+- claude
+- gemini
+- cursor
+- codex
+audit:
+  frontmatter_tokens: 95
+  status: verified

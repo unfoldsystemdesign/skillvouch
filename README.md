@@ -96,15 +96,48 @@ Search verified skills and copy install commands at **[skillvouch.github.io/skil
 ## Verified Domain Packs & Live Stats
 
 <!-- SKILLVOUCH:TABLE:START -->
-_Auto-updated: **2026-12-25 06:57 UTC** | **2** verified skills | **1** domain packs | **74** avg tokens/skill ([Full Audit Report](AUDIT_REPORT.md))_
+_Auto-updated: **2026-12-31 14:10 UTC** | **17** verified skills | **4** domain packs | **84** avg tokens/skill ([Full Audit Report](AUDIT_REPORT.md))_
 
-### `pack/visual-engineering` (Visual Storytelling and Technical Diagramming)
-Install full pack: `uvx skillvouch install pack/visual-engineering --agent agents` | Pack token budget: **149 / 1500**
+### `pack/agent-ops` (Agent Ops, CI/CD & Token Efficiency)
+Install full pack: `uvx skillvouch install pack/agent-ops --agent agents` | Pack token budget: **415 / 1500**
 
 | Skill ID | Upstream Repo | Pinned SHA | Tokens | License | Install |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| `visual/excalidraw-diagram` | [https://github.com/coleam00/excalidraw-diagram-skill](https://github.com/coleam00/excalidraw-diagram-skill) | `8646fcc9f7` | 38 | MIT | `uvx skillvouch install visual/excalidraw-diagram` |
-| `visual/visual-explainer` | [https://github.com/nicobailon/visual-explainer](https://github.com/nicobailon/visual-explainer) | `916b21212e` | 111 | MIT | `uvx skillvouch install visual/visual-explainer` |
+| `agent/caveman` | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | `95227c7c98` | 71 | Apache-2.0 | `uvx skillvouch install agent/caveman` |
+| `agent/ci-cd-automation` | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | `abeb209c43` | 50 | MIT | `uvx skillvouch install agent/ci-cd-automation` |
+| `agent/dispatching-parallel-agents` | [obra/superpowers](https://github.com/obra/superpowers) | `522986dabe` | 30 | MIT | `uvx skillvouch install agent/dispatching-parallel-agents` |
+| `agent/self-learning` | [Kulaxyz/self-learning-skills](https://github.com/Kulaxyz/self-learning-skills) | `1304fce375` | 264 | MIT | `uvx skillvouch install agent/self-learning` |
+
+### `pack/applied-ai` (Applied AI, Context Engineering & Planning)
+Install full pack: `uvx skillvouch install pack/applied-ai --agent agents` | Pack token budget: **233 / 1500**
+
+| Skill ID | Upstream Repo | Pinned SHA | Tokens | License | Install |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| `ai/brainstorming` | [obra/superpowers](https://github.com/obra/superpowers) | `522986dabe` | 50 | MIT | `uvx skillvouch install ai/brainstorming` |
+| `ai/context-engineering` | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | `abeb209c43` | 47 | MIT | `uvx skillvouch install ai/context-engineering` |
+| `ai/domain-modeling` | [mattpocock/skills](https://github.com/mattpocock/skills) | `558baad362` | 41 | MIT | `uvx skillvouch install ai/domain-modeling` |
+| `ai/humanizer` | [blader/humanizer](https://github.com/blader/humanizer) | `4440bf266f` | 95 | MIT | `uvx skillvouch install ai/humanizer` |
+
+### `pack/data-engineering` (Experimentation, Analytics & Systems Debugging)
+Install full pack: `uvx skillvouch install pack/data-engineering --agent agents` | Pack token budget: **315 / 1500**
+
+| Skill ID | Upstream Repo | Pinned SHA | Tokens | License | Install |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| `data/ab-test-design` | [Trystan-SA/product-engineer-skills](https://github.com/Trystan-SA/product-engineer-skills) | `5e0534c97f` | 119 | MIT | `uvx skillvouch install data/ab-test-design` |
+| `data/experiment-readout` | [Trystan-SA/product-engineer-skills](https://github.com/Trystan-SA/product-engineer-skills) | `5e0534c97f` | 100 | MIT | `uvx skillvouch install data/experiment-readout` |
+| `data/api-interface-design` | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | `abeb209c43` | 51 | MIT | `uvx skillvouch install data/api-interface-design` |
+| `data/diagnosing-bugs` | [mattpocock/skills](https://github.com/mattpocock/skills) | `558baad362` | 45 | MIT | `uvx skillvouch install data/diagnosing-bugs` |
+
+### `pack/visual-engineering` (Visual Storytelling, Diagramming & Frontend Design)
+Install full pack: `uvx skillvouch install pack/visual-engineering --agent agents` | Pack token budget: **464 / 1500**
+
+| Skill ID | Upstream Repo | Pinned SHA | Tokens | License | Install |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| `visual/excalidraw-diagram` | [coleam00/excalidraw-diagram-skill](https://github.com/coleam00/excalidraw-diagram-skill) | `8646fcc9f7` | 38 | MIT | `uvx skillvouch install visual/excalidraw-diagram` |
+| `visual/visual-explainer` | [nicobailon/visual-explainer](https://github.com/nicobailon/visual-explainer) | `916b21212e` | 111 | MIT | `uvx skillvouch install visual/visual-explainer` |
+| `visual/impeccable` | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | `98b3a9d307` | 145 | Apache-2.0 | `uvx skillvouch install visual/impeccable` |
+| `visual/accessibility-engineering` | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | `abeb209c43` | 65 | MIT | `uvx skillvouch install visual/accessibility-engineering` |
+| `visual/flow-test` | [Trystan-SA/product-engineer-skills](https://github.com/Trystan-SA/product-engineer-skills) | `5e0534c97f` | 105 | MIT | `uvx skillvouch install visual/flow-test` |
 <!-- SKILLVOUCH:TABLE:END -->
 
 ---

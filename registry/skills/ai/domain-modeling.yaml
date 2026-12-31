@@ -1,0 +1,19 @@
+schema_version: 1
+id: ai/domain-modeling
+name: domain-modeling
+source:
+  repo: https://github.com/mattpocock/skills
+  path: skills/engineering/domain-modeling
+  commit_sha: 558baad362af1352fb24c7998d758ba15ed8d581
+  tree_sha256: dde3ca68c60d9d07cb3660e24e3eda34e9ea66947e77861eee0a2f3ead08187a
+license: MIT
+packs:
+- applied-ai
+agents:
+- claude
+- gemini
+- cursor
+- codex
+audit:
+  frontmatter_tokens: 41
+  status: verified

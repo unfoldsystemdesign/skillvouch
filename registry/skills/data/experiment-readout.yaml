@@ -1,0 +1,19 @@
+schema_version: 1
+id: data/experiment-readout
+name: experiment-readout
+source:
+  repo: https://github.com/Trystan-SA/product-engineer-skills
+  path: skills/experiment-readout
+  commit_sha: 5e0534c97f29b82a5e2077000eb1cb8732f03296
+  tree_sha256: 4d9ee8d92f6b7013f6ee23b80e1ffa5c9d016242eb667c4009c1145aa2756e57
+license: MIT
+packs:
+- data-engineering
+agents:
+- claude
+- gemini
+- cursor
+- codex
+audit:
+  frontmatter_tokens: 100
+  status: verified
